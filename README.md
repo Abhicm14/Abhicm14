@@ -50,6 +50,10 @@ Firmware and embedded systems engineer focused on microcontroller-based system d
 
 | Project | Target Platform & Stack | Description | Status |
 | :--- | :--- | :--- | :---: |
+| **[STM32-BareMetal-Drivers](https://github.com/Abhicm14/STM32-BareMetal-Drivers)** | STM32F4 (ARM Cortex-M4), Register-Level Embedded C | 11 bare-metal peripheral drivers without HAL: GPIO, keypad, parallel LCD, DC motor/PWM, DHT11, HC-SR04 ultrasonic, and digital clock. | `Completed` |
+| **[STM32-LowPower-and-DMA](https://github.com/Abhicm14/STM32-LowPower-and-DMA)** | STM32 (ARM Cortex-M), HAL, RTC, DMA, UART, I2C | 8 battery-powered embedded projects covering Stop/Standby modes, RTC wake-up, low-power UART/I2C, EXTI + DMA, and IoT gateway nodes. | `Completed` |
+| **[ESP32-FreeRTOS-Labs](https://github.com/Abhicm14/ESP32-FreeRTOS-Labs)** | ESP32 (Dual-Core), FreeRTOS, C/C++ | Structured, non-repetitive FreeRTOS learning guide (Basic → Intermediate → Advanced) with 10-concept study guide, simulation links, Temperature Alert System, and Home Security Alarm FSM. | `Active` |
+| **[C-Systems-Projects](https://github.com/Abhicm14/C-Systems-Projects)** | C99/C11, Makefiles, Data Structures | Modular CLI systems projects: Address Book with persistence & test script, Lexical Analyzer, Source-to-HTML converter, and a 39-file linked-list Plant & Machine Manager. | `Completed` |
 | **[STM32-ESP32 WiFi Selector](https://github.com/Abhicm14/STM32-HAL-Projects/tree/main/04-Complete-Projects/STM32_ESP32_WiFi_Network_Selector)** | STM32F407 (ARM Cortex-M4), ESP32, UART, I2C, Embedded C | Dual-MCU system for real-time 2.4 GHz Wi-Fi scanning and connection. SSD1306 OLED graphical menu driven by STM32 via I2C, 3-button hardware navigation, structured inter-MCU UART packet streaming. | `Completed` |
 | **[STM32 HAL Peripheral Projects](https://github.com/Abhicm14/STM32-HAL-Projects)** | STM32F407 (ARM Cortex-M4), HAL, I2C, GPIO, Timers | Collection of sensor and display driver projects: OLED/LCD interfacing via I2C, DHT11 temperature/humidity sensing, HC-SR04 ultrasonic distance measurement, hardware timer configuration, and an IR-based visitor counting system. | `Completed` |
 
